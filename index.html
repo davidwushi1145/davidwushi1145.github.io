@@ -9,10 +9,6 @@
     <meta name="author" content="Yuanxian Li">
     <title>Yuanxian Li | ShanghaiTech University</title>
     <link rel="stylesheet" href="./Files/jemdoc.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script src="jquery.min.js"></script>
 </head>
 
 <body>
@@ -43,7 +39,7 @@
     <section id="home" class="hero-section">
         <div class="container hero-content">
             <div class="profile-image">
-                <img src="./Files/lyx.jpg" alt="Yuanxian Li">
+                <img src="./Files/lyx.jpg" alt="Yuanxian Li" width="640" height="640" fetchpriority="high">
             </div>
             <div class="profile-info">
                 <h1>Yuanxian Li <span class="chinese-name">(李元显)</span></h1>
@@ -123,24 +119,49 @@
             <div class="publication-list">
                 <div class="publication-item">
                     <div class="pub-content">
-                        <h3>GIL-DDI: Multi-View Graph Invariant Learning for Unknown Drug-Drug Interaction
-                            Prediction</h3>
-                        <p class="authors"><strong>Y Li</strong>, Y Du, H Peng, Z He, X Jin, C Xie</p>
-                        <p class="venue">Knowledge and Information Systems, 2025</p>
+                        <h3><a href="https://doi.org/10.1145/3807503.3819483" target="_blank">BASIS: An
+                            LLM-Empowered Benchmark and Agent System for Inferring Synthetic Lethality</a></h3>
+                        <p class="authors"><strong>Y Li</strong>, S Tao, Y Feng, J Zheng</p>
+                        <p class="venue">17th ACM International Conference on Bioinformatics, Computational Biology
+                            and Health Informatics (ACM BCB), 2026</p>
                     </div>
                     <div class="pub-image">
-                        <img src="./Files/ddi_fig.jpg" alt="GIL-DDI Architecture">
+                        <img src="./Files/basis_fig-400.webp"
+                             srcset="./Files/basis_fig-400.webp 400w, ./Files/basis_fig-800.webp 800w"
+                             sizes="(max-width: 900px) calc(100vw - 100px), 400px"
+                             width="400" height="225" loading="lazy" decoding="async" alt="BASIS Framework">
                     </div>
                 </div>
                 <div class="publication-item">
                     <div class="pub-content">
-                        <h3>Retinexmamba: Retinex-based mamba for low-light image enhancement</h3>
+                        <h3><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7"
+                               target="_blank">GIL-DDI: Multi-View Graph Invariant Learning for Unknown Drug-Drug
+                            Interaction Prediction</a></h3>
+                        <p class="authors"><strong>Y Li</strong>, Y Du, H Peng, Z He, X Jin, C Xie</p>
+                        <p class="venue">Knowledge and Information Systems, 2025</p>
+                    </div>
+                    <div class="pub-image">
+                        <img src="./Files/ddi_fig-400.webp"
+                             srcset="./Files/ddi_fig-400.webp 400w, ./Files/ddi_fig-800.webp 800w"
+                             sizes="(max-width: 900px) calc(100vw - 100px), 400px"
+                             width="400" height="230" loading="lazy" decoding="async" alt="GIL-DDI Architecture">
+                    </div>
+                </div>
+                <div class="publication-item">
+                    <div class="pub-content">
+                        <h3><a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30"
+                               target="_blank">RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement</a>
+                        </h3>
                         <p class="authors">J Bai, Y Yin, Q He, <strong>Y Li</strong>, X Zhang</p>
                         <p class="venue">International Conference on Neural Information Processing, 427-442, 2024
                         </p>
                     </div>
                     <div class="pub-image">
-                        <img src="./Files/low_fig.png" alt="Retinexmamba Architecture">
+                        <img src="./Files/low_fig-400.webp"
+                             srcset="./Files/low_fig-400.webp 400w, ./Files/low_fig-800.webp 800w"
+                             sizes="(max-width: 900px) calc(100vw - 100px), 400px"
+                             width="400" height="269" loading="lazy" decoding="async"
+                             alt="Retinexmamba Architecture">
                     </div>
                 </div>
             </div>
