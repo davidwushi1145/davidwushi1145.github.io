@@ -93,7 +93,7 @@ abbr[title] { text-decoration: none; }
 .pub-image:hover img { border-color: var(--primary-color); }
 .figure-caption { display: block; margin-top: 5px; color: var(--light-text); font-size: .75rem; text-align: right; }
 
-.news-list { max-width: 90ch; }
+.news-list { max-width: none; }
 .news-list li { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: baseline; font-size: .9rem; }
 .news-list li + li { margin-top: 14px; }
 .date { color: var(--light-text); font-size: .8rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
