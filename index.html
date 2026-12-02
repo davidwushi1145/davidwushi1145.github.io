@@ -4,11 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yuanxian Li's Personal Homepage - Master’s Student at ShanghaiTech University">
-    <meta name="keywords" content="李元显, Li Yuanxian, Yuanxian Li, ShanghaiTech, AI, Knowledge Graph">
+    <meta name="description" content="Yuanxian Li (李元显) is a master’s student at ShanghaiTech University researching knowledge graphs, LLM agents, and AI for drug discovery and precision oncology.">
+    <meta name="keywords" content="李元显, Li Yuanxian, Yuanxian Li, ShanghaiTech, AI for Science, Knowledge Graph, Drug Discovery, Synthetic Lethality, LLM Agents">
     <meta name="author" content="Yuanxian Li">
-    <title>Yuanxian Li | ShanghaiTech University</title>
+    <title>Yuanxian Li (李元显) | Knowledge Graphs and AI for Science | ShanghaiTech University</title>
+    <link rel="canonical" href="https://wushiqwq.tech/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Yuanxian Li">
+    <meta property="og:title" content="Yuanxian Li (李元显) | Knowledge Graphs and AI for Science | ShanghaiTech University">
+    <meta property="og:description" content="Yuanxian Li (李元显) is a master’s student at ShanghaiTech University researching knowledge graphs, LLM agents, and AI for drug discovery and precision oncology.">
+    <meta property="og:url" content="https://wushiqwq.tech/">
+    <meta property="og:image" content="https://wushiqwq.tech/Files/lyx.jpg">
+    <meta property="profile:first_name" content="Yuanxian">
+    <meta property="profile:last_name" content="Li">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Yuanxian Li (李元显) | Knowledge Graphs and AI for Science | ShanghaiTech University">
+    <meta name="twitter:description" content="Yuanxian Li (李元显) is a master’s student at ShanghaiTech University researching knowledge graphs, LLM agents, and AI for drug discovery and precision oncology.">
+    <meta name="twitter:image" content="https://wushiqwq.tech/Files/lyx.jpg">
     <link rel="stylesheet" href="./Files/jemdoc.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://wushiqwq.tech/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://wushiqwq.tech/#person",
+        "name": "Yuanxian Li",
+        "alternateName": "李元显",
+        "description": "Master’s student in Computer Science and Technology at ShanghaiTech University researching knowledge graphs, LLM agents, and AI for drug discovery and precision oncology.",
+        "url": "https://wushiqwq.tech/",
+        "image": "https://wushiqwq.tech/Files/lyx.jpg",
+        "email": "mailto:yuanxianl@acm.org",
+        "jobTitle": "Master’s Student in Computer Science and Technology",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "ShanghaiTech University",
+          "url": "https://www.shanghaitech.edu.cn/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Yunnan University"
+        },
+        "knowsAbout": [
+          "Knowledge Graphs",
+          "AI for Science",
+          "Drug Discovery",
+          "Synthetic Lethality",
+          "LLM Agents",
+          "Precision Oncology"
+        ],
+        "sameAs": [
+          "https://scholar.google.com/citations?user=XzjArx8AAAAJ&hl=zh-CN&oi=sra",
+          "https://github.com/davidwushi1145",
+          "https://wushiqwq.cn/"
+        ]
+      }
+    }
+    </script>
 </head>
 
 <body>
@@ -60,12 +113,15 @@
                 </div>
             </div>
             <div id="bio" class="biography">
-                <p>I am a master’s student at <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener noreferrer">ShanghaiTech University</a>
-                    (<a href="https://sist.shanghaitech.edu.cn/main.htm" target="_blank" rel="noopener noreferrer"><abbr title="School of Information Science and Technology">SIST</abbr></a>), advised by
+                <p>I am a master’s student in the <a href="https://sist.shanghaitech.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Information Science and Technology (SIST)</a>
+                    at <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener noreferrer">ShanghaiTech University</a>, advised by
                     Prof. <a href="https://sist.shanghaitech.edu.cn/zhengjie/main.htm" target="_blank" rel="noopener noreferrer">Jie Zheng</a>.
                     I received my B.S. in Software Engineering from Yunnan University in 2025.</p>
-                <p>My interests include <strong>knowledge graph reasoning, completion, and alignment</strong>,
-                    and <strong>AI for Science</strong>, particularly drug discovery. I also contribute to open-source projects.</p>
+                <p>My research focuses on <strong>knowledge graph reasoning, completion, and alignment</strong> and <strong>AI for Science</strong> in biomedicine.
+                    Recent work includes jurisdiction-aware longitudinal oncology agents (Gelato),
+                    active learning for budget-constrained single-cell perturbation screens (PertAL),
+                    LLM benchmarking and neuro-symbolic verification for synthetic lethality (<a href="#basis">BASIS</a>),
+                    and multi-view graph invariant learning for unknown drug–drug interaction prediction (<a href="#gil-ddi">GIL-DDI</a>).</p>
             </div>
         </div>
     </section>
@@ -91,7 +147,7 @@
                 </li>
                 <li>
                     <time class="date" datetime="2026-05">May 2026</time>
-                    <span class="content">Paper on Synthetic Lethality (BASIS) accepted as a <strong>full paper (Long Oral)</strong> by <strong><a
+                    <span class="content">Paper on Synthetic Lethality (<a href="#basis">BASIS</a>) accepted as a <strong>full paper (Long Oral)</strong> by <strong><a
                             href="https://acm-bcb.org/" target="_blank" rel="noopener noreferrer">ACM BCB 2026</a></strong>. (<a
                             href="https://dl.acm.org/doi/10.1145/3807503.3819483"
                             target="_blank" rel="noopener noreferrer">Paper</a>, <a href="https://github.com/davidwushi1145/BASIS"
@@ -99,7 +155,7 @@
                 </li>
                 <li>
                     <time class="date" datetime="2025-10">Oct 2025</time>
-                    <span class="content">Paper on drug interaction accepted by <strong><a
+                    <span class="content">Paper on drug interaction (<a href="#gil-ddi">GIL-DDI</a>) accepted by <strong><a
                             href="https://link.springer.com/journal/10115" target="_blank" rel="noopener noreferrer">Knowledge and Information
                                     Systems</a></strong>. (<a
                             href="https://link.springer.com/article/10.1007/s10115-025-02636-7"
@@ -108,7 +164,7 @@
                 </li>
                 <li>
                     <time class="date" datetime="2024-08">Aug 2024</time>
-                    <span class="content">Paper on Low-light Image Enhancement accepted by <strong><a
+                    <span class="content">Paper on Low-light Image Enhancement (<a href="#retinexmamba">RetinexMamba</a>) accepted by <strong><a
                             href="https://iconip2024.org/" target="_blank" rel="noopener noreferrer">ICONIP2024</a></strong>. (<a
                             href="https://arxiv.org/abs/2405.03349v2" target="_blank" rel="noopener noreferrer">Paper</a>, <a
                             href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer">Code</a>)</span>
@@ -125,16 +181,16 @@
 
     <section id="publications" class="section" aria-labelledby="publications-title" tabindex="-1">
         <div class="container">
-            <div class="section-heading"><h2 id="publications-title" class="section-title">Publications</h2><span class="section-note">2024–2026</span></div>
+            <div class="section-heading"><h2 id="publications-title" class="section-title">Selected Publications</h2></div>
             <div class="publication-list">
-                <article class="publication-item">
+                <article id="basis" class="publication-item">
                     <div class="pub-content">
                         <p class="pub-meta">ACM BCB · 2026</p>
                         <span class="badge">Full paper · Long Oral</span>
                         <h3><a href="https://doi.org/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer">BASIS: An
                             LLM-Empowered Benchmark and Agent System for Inferring Synthetic Lethality</a></h3>
-                        <p class="authors"><strong>Y Li</strong>, S Tao, Y Feng, J Zheng</p>
-                        <p class="pub-summary">A benchmark and LLM-powered agent system for inferring synthetic lethality.</p>
+                        <p class="authors"><strong>Yuanxian Li</strong>, S Tao, Y Feng, J Zheng</p>
+                        <p class="pub-summary">Introduces SL-Bench (seven hierarchical reasoning tasks) and SL-Agent (a neuro-symbolic GraphRAG Solver-Verifier), enabling an 8B open-source model to outperform proprietary baselines on the hardest synthetic-lethality task.</p>
                         <div class="pub-links"><a href="https://doi.org/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer" aria-label="Read BASIS paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/davidwushi1145/BASIS" target="_blank" rel="noopener noreferrer" aria-label="View BASIS code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
                     <a class="pub-image" href="./Files/basis_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size BASIS figure">
@@ -145,14 +201,14 @@
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
                 </article>
-                <article class="publication-item">
+                <article id="gil-ddi" class="publication-item">
                     <div class="pub-content">
                         <p class="pub-meta">Knowledge and Information Systems · 2025</p>
                         <h3><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7"
                                target="_blank" rel="noopener noreferrer">GIL-DDI: Multi-View Graph Invariant Learning for Unknown Drug-Drug
                             Interaction Prediction</a></h3>
-                        <p class="authors"><strong>Y Li</strong>, Y Du, H Peng, Z He, X Jin, C Xie</p>
-                        <p class="pub-summary">Multi-view graph invariant learning for predicting unknown drug–drug interactions.</p>
+                        <p class="authors"><strong>Yuanxian Li</strong>, Y Du, H Peng, Z He, X Jin, C Xie</p>
+                        <p class="pub-summary">Extracts transferable invariant features from multi-view drug knowledge graphs via graph attention networks to mitigate feature shift when predicting interactions for unseen drugs.</p>
                         <div class="pub-links"><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7" target="_blank" rel="noopener noreferrer" aria-label="Read GIL-DDI paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/davidwushi1145/GIL-DDI" target="_blank" rel="noopener noreferrer" aria-label="View GIL-DDI code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
                     <a class="pub-image" href="./Files/ddi_fig.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full-size GIL-DDI figure">
@@ -163,14 +219,14 @@
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
                 </article>
-                <article class="publication-item">
+                <article id="retinexmamba" class="publication-item">
                     <div class="pub-content">
                         <p class="pub-meta">ICONIP · 2024</p>
                         <h3><a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30"
                                target="_blank" rel="noopener noreferrer">RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement</a>
                         </h3>
-                        <p class="authors">J Bai, Y Yin, Q He, <strong>Y Li</strong>, X Zhang</p>
-                        <p class="pub-summary">A Retinex-based Mamba approach to enhancing images captured in low light.</p>
+                        <p class="authors">J Bai, Y Yin, Q He, <strong>Yuanxian Li</strong>, X Zhang</p>
+                        <p class="pub-summary">Combines Retinex physical decomposition with State Space Models (Mamba) and fused attention to achieve low-light image enhancement with lower computational overhead than Transformer-based baselines.</p>
                         <div class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30" target="_blank" rel="noopener noreferrer" aria-label="Read RetinexMamba paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer" aria-label="View RetinexMamba code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
                     <a class="pub-image" href="./Files/low_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size RetinexMamba figure">
@@ -191,12 +247,12 @@
             <h2 id="research-title" class="section-title">Research Interests</h2>
             <div class="research-grid">
                 <div class="research-item">
-                    <h3>Knowledge Graph</h3>
-                    <p>Representation Learning, Reasoning, Completion, Embedding, Alignment</p>
+                    <h3>Knowledge Graphs &amp; Graph Learning</h3>
+                    <p>Representation learning, reasoning, completion, alignment, and invariant graph learning for structured biomedical knowledge and GraphRAG verification.</p>
                 </div>
                 <div class="research-item">
-                    <h3>AI for Science (AI4S)</h3>
-                    <p>AI for Physics, AI for Chemistry, Drug Discovery, Scientific Discovery</p>
+                    <h3>AI for Science &amp; Biomedical Agents</h3>
+                    <p>LLM agents and active learning for drug discovery, synthetic lethality inference, longitudinal oncology decision support, and single-cell perturbation screens.</p>
                 </div>
             </div>
         </div>
@@ -230,13 +286,10 @@
             <h2 id="projects-title" class="section-title">Selected Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <p class="project-category">ChatGLM-6B · Medical Q&A</p>
+                    <p class="project-category">ChatGLM-6B · Medical Q&amp;A</p>
                     <h3>Medical ChatGLM</h3>
-                    <p>Fine-tuning ChatGLM-6B with a Chinese medical instruction dataset to improve medical Q&A
+                    <p>Fine-tuning ChatGLM-6B with a Chinese medical instruction dataset to improve medical Q&amp;A
                         performance.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
-                    </div>
                 </div>
                 <div class="project-card">
                     <p class="project-category">PM4Py / Flask · Process mining</p>

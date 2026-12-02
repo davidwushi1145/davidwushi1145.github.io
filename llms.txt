@@ -1,0 +1,32 @@
+# Yuanxian Li (李元显)
+
+> Master's student in Computer Science and Technology at ShanghaiTech University (School of Information Science and Technology, SIST), advised by Prof. Jie Zheng. Research focuses on knowledge graphs, LLM agents, and AI for Science (drug discovery, synthetic lethality, precision oncology, and single-cell perturbation screens).
+
+## Academic Profile
+
+- [Homepage & Biography](https://wushiqwq.tech/#bio): Overview of academic background, affiliation at ShanghaiTech University (SIST), B.S. in Software Engineering from Yunnan University (2025), and research narrative.
+- [News](https://wushiqwq.tech/#news): Recent paper acceptances and milestones (AAAI 2027, Briefings in Bioinformatics, ECCB 2026, ACM BCB 2026).
+- [Selected Publications](https://wushiqwq.tech/#publications): Publication list with authors, venues, summaries, DOI/publisher links, and code repositories.
+- [Research Interests](https://wushiqwq.tech/#research): Knowledge graph representation/reasoning/alignment and AI for Science in biomedicine.
+- [Education](https://wushiqwq.tech/#education): ShanghaiTech University (M.S., 2025–Present) and Yunnan University (B.S., 2021–2025).
+- [Selected Projects](https://wushiqwq.tech/#projects): Open-source and engineering projects in LLM fine-tuning, process mining, computer vision, and web systems.
+- [Honors & Awards](https://wushiqwq.tech/#awards): National Scholarship for Graduate Students (2026), Hua Hong Scholarship (2026), and competition awards.
+
+## Selected Publications
+
+- [BASIS (ACM BCB 2026, Long Oral)](https://wushiqwq.tech/#basis): LLM-empowered benchmark (SL-Bench) and neuro-symbolic GraphRAG agent system (SL-Agent) for inferring synthetic lethality (Yuanxian Li, S. Tao, Y. Feng, J. Zheng; [Paper](https://doi.org/10.1145/3807503.3819483), [Code](https://github.com/davidwushi1145/BASIS)).
+- [GIL-DDI (Knowledge and Information Systems 2025)](https://wushiqwq.tech/#gil-ddi): Multi-view graph invariant learning for unknown drug-drug interaction prediction (Yuanxian Li, Y. Du, H. Peng, Z. He, X. Jin, C. Xie; [Paper](https://link.springer.com/article/10.1007/s10115-025-02636-7), [Code](https://github.com/davidwushi1145/GIL-DDI)).
+- [RetinexMamba (ICONIP 2024)](https://wushiqwq.tech/#retinexmamba): Retinex-based State Space Model (Mamba) for low-light image enhancement (J. Bai, Y. Yin, Q. He, Yuanxian Li, X. Zhang; [Paper](https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30), [Code](https://github.com/YhuoyuH/RetinexMamba)).
+
+## Recent Accepted Work
+
+- [Gelato (AAAI 2027 Main Technical Track)](https://wushiqwq.tech/#news): Paper on longitudinal oncology decision support accepted in Dec 2026.
+- [PertAL (Briefings in Bioinformatics 2026 / ECCB 2026 Poster)](https://wushiqwq.tech/#news): Paper on single-cell perturbation screens accepted in Nov 2026 (poster at ECCB 2026).
+
+## External Profiles & Cross-Links
+
+- [Google Scholar](https://scholar.google.com/citations?user=XzjArx8AAAAJ&hl=zh-CN&oi=sra)
+- [GitHub (@davidwushi1145)](https://github.com/davidwushi1145)
+- [Personal Blog](https://wushiqwq.cn/)
+- [Email](mailto:yuanxianl@acm.org)
+- [Supervisor: Prof. Jie Zheng (ShanghaiTech SIST)](https://sist.shanghaitech.edu.cn/zhengjie/main.htm)
