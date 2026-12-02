@@ -68,7 +68,7 @@ p { overflow-wrap: break-word; }
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; margin-top: 6px; }
 .email-link { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; }
 abbr[title] { text-decoration: none; }
-.biography { max-width: 75ch; margin-top: 28px; font-size: .96rem; }
+.biography { max-width: none; margin-top: 28px; font-size: .96rem; }
 .biography p + p { margin-top: 12px; }
 
 /* Publication text leads; figures are supplementary links to original images. */
