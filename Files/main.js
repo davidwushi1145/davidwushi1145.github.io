@@ -90,3 +90,102 @@ backToTop.addEventListener('click', () => {
 
 header.classList.add('is-enhanced');
 updateScrollState();
+
+// Expose read-only academic profile tools via WebMCP when supported by the browser.
+function registerWebMcpTools() {
+    const modelContext =
+        (typeof document !== 'undefined' && document.modelContext) ||
+        (typeof navigator !== 'undefined' && navigator.modelContext);
+    if (!modelContext || typeof modelContext.registerTool !== 'function') return;
+
+    const controller = new AbortController();
+    const { signal } = controller;
+    window.addEventListener('pagehide', () => controller.abort(), { once: true });
+
+    const tools = [
+        {
+            name: 'get_academic_profile',
+            description: 'Return Yuanxian Li’s academic profile, affiliation, biography, and external profile links.',
+            inputSchema: {
+                type: 'object',
+                properties: {},
+                additionalProperties: false,
+            },
+            execute: async () => ({
+                name: document.getElementById('profile-name')?.textContent.trim() || 'Yuanxian Li',
+                affiliation: 'ShanghaiTech University (SIST)',
+                focus: document.querySelector('.research-focus')?.textContent.trim() || '',
+                biography: [...document.querySelectorAll('#bio p')].map(p => p.textContent.trim()),
+                links: {
+                    homepage: 'https://wushiqwq.tech/',
+                    llmsTxt: 'https://wushiqwq.tech/llms.txt',
+                    scholar: 'https://scholar.google.com/citations?user=XzjArx8AAAAJ',
+                    github: 'https://github.com/davidwushi1145',
+                    email: 'mailto:yuanxianl@acm.org',
+                },
+            }),
+        },
+        {
+            name: 'list_publications',
+            description: 'List selected publications on the page, optionally filtering by keyword in title, venue, or summary.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    query: {
+                        type: 'string',
+                        description: 'Optional case-insensitive keyword filter (e.g., Gelato, BASIS, AAAI, PertAL).',
+                    },
+                },
+                additionalProperties: false,
+            },
+            execute: async (input = {}) => {
+                const q = (input && typeof input.query === 'string' ? input.query : '').trim().toLowerCase();
+                const items = [...document.querySelectorAll('#publications .publication-item')].map(article => ({
+                    id: article.id,
+                    venue: article.querySelector('.pub-meta')?.textContent.trim() || '',
+                    badge: article.querySelector('.badge')?.textContent.trim() || '',
+                    title: article.querySelector('h3')?.textContent.trim() || '',
+                    authors: article.querySelector('.authors')?.textContent.trim() || '',
+                    summary: article.querySelector('.pub-summary')?.textContent.trim() || '',
+                    links: [...article.querySelectorAll('.pub-links a')].map(a => ({
+                        label: a.textContent.replace('↗', '').trim(),
+                        url: a.href,
+                    })),
+                }));
+                const filtered = q
+                    ? items.filter(it => `${it.id} ${it.title} ${it.venue} ${it.summary}`.toLowerCase().includes(q))
+                    : items;
+                return { count: filtered.length, publications: filtered };
+            },
+        },
+        {
+            name: 'navigate_to_section',
+            description: 'Scroll the homepage to a specific section (home, news, publications, research, education, projects, awards).',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    section: {
+                        type: 'string',
+                        enum: ['home', 'news', 'publications', 'research', 'education', 'projects', 'awards'],
+                        description: 'Target section ID to navigate to.',
+                    },
+                },
+                required: ['section'],
+                additionalProperties: false,
+            },
+            execute: async ({ section }) => {
+                const target = document.getElementById(section);
+                if (!target) return { ok: false, error: `Section "${section}" not found` };
+                target.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+                target.focus({ preventScroll: true });
+                return { ok: true, section, url: `${location.origin}${location.pathname}#${section}` };
+            },
+        },
+    ];
+
+    for (const tool of tools) {
+        Promise.resolve(modelContext.registerTool(tool, { signal })).catch(() => {});
+    }
+}
+
+registerWebMcpTools();

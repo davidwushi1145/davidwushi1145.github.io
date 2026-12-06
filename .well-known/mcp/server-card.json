@@ -1,0 +1,17 @@
+{
+  "serverInfo": {
+    "name": "Yuanxian Li Academic Profile",
+    "version": "1.0.0"
+  },
+  "description": "Academic homepage and publication metadata for Yuanxian Li (ShanghaiTech University), covering LLM agents, knowledge-grounded reasoning, and AI for Science.",
+  "url": "https://wushiqwq.tech/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  }
+}

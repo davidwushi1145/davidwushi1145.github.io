@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "academic-profile",
+      "type": "skill-md",
+      "description": "Retrieve Yuanxian Li’s academic biography, research focus, publications, and links from wushiqwq.tech.",
+      "url": "/.well-known/agent-skills/academic-profile/SKILL.md",
+      "digest": "sha256:32d886c176fe76390075018b7b6dbfb3f38c0b06c4da1a2d8eaea7bfb863cf57"
+    }
+  ]
+}

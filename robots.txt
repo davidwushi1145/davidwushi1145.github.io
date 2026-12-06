@@ -1,8 +1,10 @@
 # Open crawl policy for Yuanxian Li's public academic homepage (https://wushiqwq.tech/).
 # Allows search engines, AI search/retrieval bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot),
 # user-triggered fetchers (ChatGPT-User, Claude-User), and model crawlers.
-# To opt out of AI model training later, add Disallow rules for GPTBot, ClaudeBot, CCBot, or Google-Extended.
+# To opt out of AI model training later, set ai-train=no and add Disallow rules for training crawlers.
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 
 Sitemap: https://wushiqwq.tech/sitemap.xml
+Agentmap: https://wushiqwq.tech/.well-known/ai-catalog.json

@@ -1,0 +1,30 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Yuanxian Li (wushiqwq.tech)",
+    "identifier": "did:web:wushiqwq.tech"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:wushiqwq.tech:skill:academic-profile",
+      "displayName": "Yuanxian Li Academic Profile Skill",
+      "type": "text/markdown",
+      "url": "https://wushiqwq.tech/.well-known/agent-skills/academic-profile/SKILL.md",
+      "representativeQueries": [
+        "Summarize Yuanxian Li's research focus and education",
+        "List Yuanxian Li's publications and code repositories",
+        "Find Yuanxian Li's contact information at ShanghaiTech University"
+      ]
+    },
+    {
+      "identifier": "urn:air:wushiqwq.tech:server:academic-profile-mcp",
+      "displayName": "Yuanxian Li Academic Profile MCP Server Card",
+      "type": "application/mcp-server-card+json",
+      "url": "https://wushiqwq.tech/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "Query Yuanxian Li's AAAI 2027 Gelato and ACM BCB 2026 BASIS papers",
+        "Inspect available agent discovery capabilities on wushiqwq.tech"
+      ]
+    }
+  ]
+}
