@@ -10,7 +10,7 @@
 - [Research Interests](https://wushiqwq.tech/#research): LLM agents, verification, and evaluation; knowledge graphs and AI for Science in biomedicine.
 - [Education](https://wushiqwq.tech/#education): ShanghaiTech University (M.S., 2025–Present) and Yunnan University (B.S., 2021–2025).
 - [Selected Projects](https://wushiqwq.tech/#projects): Open-source and engineering projects in LLM fine-tuning, process mining, computer vision, and web systems.
-- [Honors & Awards](https://wushiqwq.tech/#awards): National Scholarship for Graduate Students (2026), Hua Hong Scholarship (2026), and competition awards.
+- [Honors & Awards](https://wushiqwq.tech/#awards): National Scholarship for Graduate Students (2026), Merit Student at ShanghaiTech University (2026), Hua Hong Scholarship (2026), and competition awards.
 
 ## Selected Publications
 
