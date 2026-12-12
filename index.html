@@ -22,7 +22,7 @@
     <meta name="twitter:title" content="Yuanxian Li (李元显) | LLM Agents &amp; AI for Science | ShanghaiTech University">
     <meta name="twitter:description" content="Yuanxian Li (李元显) is a master’s student at ShanghaiTech University researching LLM agents, knowledge-grounded reasoning, and AI for Science in biomedicine.">
     <meta name="twitter:image" content="https://wushiqwq.tech/Files/lyx.jpg">
-    <link rel="stylesheet" href="./Files/jemdoc.css?v=20261207">
+    <link rel="stylesheet" href="./Files/jemdoc.css?v=20261212">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -72,209 +72,165 @@
     <div class="container">
         <nav class="main-nav" aria-label="Main navigation">
             <a href="#home" class="logo">Yuanxian Li</a>
-            <ul class="nav-links" id="main-navigation">
-                <li><a href="#home" aria-current="location">Home</a></li>
-                <li><a href="#news">News</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#awards">Awards</a></li>
-            </ul>
             <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
                 <span aria-hidden="true"></span>
                 <span aria-hidden="true"></span>
                 <span aria-hidden="true"></span>
             </button>
+            <ul class="nav-links" id="main-navigation">
+                <li><a href="#home" aria-current="location">Home</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
         </nav>
     </div>
 </header>
 
 <main id="main-content" tabindex="-1">
-    <section id="home" class="hero-section" aria-labelledby="profile-name" tabindex="-1">
-        <div class="container">
-            <div class="hero-content">
-                <div class="profile-image">
-                    <img src="./Files/lyx.jpg" alt="Yuanxian Li" width="640" height="640" fetchpriority="high">
-                </div>
+    <section id="home" aria-labelledby="profile-name" tabindex="-1">
+        <div class="hero-section">
+            <div class="container hero-content">
+                <img class="profile-image" src="./Files/lyx.jpg" alt="Yuanxian Li" width="640" height="640" fetchpriority="high">
                 <div class="profile-info">
-                    <p class="eyebrow">ShanghaiTech University · Shanghai, China</p>
                     <h1 id="profile-name">Yuanxian Li <span class="chinese-name" lang="zh">李元显</span></h1>
-                    <p class="subtitle">Master’s student in Computer Science and Technology</p>
-                    <p class="research-focus">LLM agents and knowledge-grounded reasoning for scientific discovery.</p>
-                    <div class="social-links">
-                        <a href="https://scholar.google.com/citations?user=XzjArx8AAAAJ&amp;hl=zh-CN&amp;oi=sra" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Scholar <span aria-hidden="true">↗</span></a>
-                        <a href="https://github.com/davidwushi1145" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub <span aria-hidden="true">↗</span></a>
-                    </div>
-                    <div class="contact-links">
-                        <a class="email-link" href="mailto:yuanxianl@acm.org">yuanxianl@acm.org</a>
-                        <a href="https://wushiqwq.cn/" target="_blank" rel="noopener noreferrer" class="secondary-link">Blog</a>
-                        <a href="./Files/wx.jpeg" target="_blank" rel="noopener noreferrer" class="secondary-link">WeChat</a>
-                    </div>
+                    <p class="subtitle">Master’s student at <span class="affiliation">ShanghaiTech University (SIST)</span>
+                        <span class="advisor">Advised by <a href="https://sist.shanghaitech.edu.cn/zhengjie/main.htm" target="_blank" rel="noopener noreferrer">Prof. Jie Zheng</a></span>
+                    </p>
                 </div>
-            </div>
-            <div id="bio" class="biography">
-                <p>I am a master’s student in the <a href="https://sist.shanghaitech.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Information Science and Technology (SIST)</a>
-                    at <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener noreferrer">ShanghaiTech University</a>, advised by
-                    Prof. <a href="https://sist.shanghaitech.edu.cn/zhengjie/main.htm" target="_blank" rel="noopener noreferrer">Jie Zheng</a>.
-                    I received my B.S. in Software Engineering from Yunnan University in 2025.</p>
-                <p>My research focuses on <strong>LLM agents and knowledge-grounded reasoning</strong>, with an emphasis on making them reliable for <strong>AI for Science</strong> in biomedicine.
-                    In <a href="#gelato">Gelato</a>, we built an oncology decision-support agent that tracks patient state across visits and checks proposed treatments against regional guidelines.
-                    In <a href="#basis">BASIS</a>, we paired a seven-task synthetic-lethality reasoning benchmark with a neuro-symbolic solver–verifier agent.
-                    I have also worked on active learning for budget-constrained single-cell perturbation screens (<a href="#pertal">PertAL</a>)
-                    and multi-view graph invariant learning for predicting interactions of unseen drugs (<a href="#gil-ddi">GIL-DDI</a>).</p>
+                <p class="research-focus">I study LLM agents and knowledge-grounded reasoning for biomedical research, from cancer care to single-cell experiments.</p>
+                <div class="social-links">
+                    <a href="https://scholar.google.com/citations?user=XzjArx8AAAAJ&amp;hl=zh-CN&amp;oi=sra" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Scholar <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/davidwushi1145" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="#bio" class="about-link">About <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:yuanxianl@acm.org">yuanxianl@acm.org</a>
+                    <a href="https://wushiqwq.cn/" target="_blank" rel="noopener noreferrer">Blog</a>
+                    <a href="./Files/wx.jpeg" target="_blank" rel="noopener noreferrer" aria-label="WeChat QR code">WeChat</a>
+                </div>
             </div>
         </div>
-    </section>
-
-    <section id="news" class="section" aria-labelledby="news-title" tabindex="-1">
         <div class="container">
-            <h2 id="news-title" class="section-title">News</h2>
-            <ul class="news-list">
-                <li>
-                    <time class="date" datetime="2026-12">Dec 2026</time>
-                    <span class="content">Paper on longitudinal oncology decision support (<a href="#gelato">Gelato</a>) accepted to the <strong>Main Technical Track</strong> of <strong><a
-                            href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI 2027</a></strong>. (<a
-                            href="https://github.com/davidwushi1145/gelato" target="_blank" rel="noopener noreferrer">Code</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2026-11">Nov 2026</time>
-                    <span class="content">Paper on single-cell perturbation screens (<a href="#pertal">PertAL</a>) accepted by <strong><a
-                            href="https://academic.oup.com/bib" target="_blank" rel="noopener noreferrer">Briefings in Bioinformatics</a></strong>. (<a
-                            href="https://github.com/JieZheng-ShanghaiTech/PertAL" target="_blank" rel="noopener noreferrer">Code</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2026-08">Aug 2026</time>
-                    <span class="content">Work on single-cell perturbation screens (<a href="#pertal">PertAL</a>) accepted as a <strong>Poster</strong> at <strong><a
-                            href="https://eccb2026.org/" target="_blank" rel="noopener noreferrer">ECCB 2026</a></strong>. (<a
-                            href="https://www.eccb.org/2026/posters/poster/a-s-b-19-pertal-an-efficient-and-robust-active-learning-framework-for-budget-constrained-single-cell-perturbation-screens.html" target="_blank" rel="noopener noreferrer">Poster</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2026-05">May 2026</time>
-                    <span class="content">Paper on Synthetic Lethality (<a href="#basis">BASIS</a>) accepted as a <strong>full paper (Long Oral)</strong> by <strong><a
-                            href="https://acm-bcb.org/" target="_blank" rel="noopener noreferrer">ACM BCB 2026</a></strong>. (<a
-                            href="https://dl.acm.org/doi/10.1145/3807503.3819483"
-                            target="_blank" rel="noopener noreferrer">Paper</a>, <a href="https://github.com/davidwushi1145/BASIS"
-                                                          target="_blank" rel="noopener noreferrer">Code</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2025-10">Oct 2025</time>
-                    <span class="content">Paper on drug interaction (<a href="#gil-ddi">GIL-DDI</a>) accepted by <strong><a
-                            href="https://link.springer.com/journal/10115" target="_blank" rel="noopener noreferrer">Knowledge and Information
-                                    Systems</a></strong>. (<a
-                            href="https://link.springer.com/article/10.1007/s10115-025-02636-7"
-                            target="_blank" rel="noopener noreferrer">Paper</a>, <a href="https://github.com/davidwushi1145/GIL-DDI"
-                                                          target="_blank" rel="noopener noreferrer">Code</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2024-08">Aug 2024</time>
-                    <span class="content">Paper on Low-light Image Enhancement (<a href="#retinexmamba">RetinexMamba</a>) accepted by <strong><a
-                            href="https://iconip2024.org/" target="_blank" rel="noopener noreferrer">ICONIP2024</a></strong>. (<a
-                            href="https://arxiv.org/abs/2405.03349v2" target="_blank" rel="noopener noreferrer">Paper</a>, <a
-                            href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer">Code</a>)</span>
-                </li>
-                <li>
-                    <time class="date" datetime="2023-10">Oct 2023</time>
-                    <span class="content">Multi-point recognition system based on YOLOv8. (<a
-                            href="https://banquan.tianyancha.com/rj/search/2023SR1773293" target="_blank" rel="noopener noreferrer">Link</a>,
-                            <a href="./Files/zs1.pdf" target="_blank" rel="noopener noreferrer">Certificate</a>)</span>
-                </li>
-            </ul>
+            <div class="news-preview" hidden>
+                <a class="all-news" href="#news">All news <span aria-hidden="true">↓</span></a>
+            </div>
         </div>
     </section>
 
     <section id="publications" class="section" aria-labelledby="publications-title" tabindex="-1">
         <div class="container">
-            <div class="section-heading"><h2 id="publications-title" class="section-title">Selected Publications</h2></div>
+            <h2 id="publications-title" class="section-title">Selected Publications</h2>
             <div class="publication-list">
-                <article id="gelato" class="publication-item">
+                <article id="gelato" class="publication-item" tabindex="-1">
                     <div class="pub-content">
-                        <p class="pub-meta">AAAI · 2027</p>
-                        <span class="badge">Accepted · Main Technical Track</span>
+                        <div class="pub-heading">
+                            <p class="pub-meta">AAAI · 2027</p>
+                            <span class="badge">Accepted · Main Technical Track</span>
+                        </div>
                         <h3>Gelato: A Broad-to-Local Agent for Jurisdiction-Aware Longitudinal Oncology Decision Support</h3>
                         <p class="authors">S Tao<sup>*</sup>, <strong>Yuanxian Li</strong><sup>*</sup>, R Zhang, P Chen, J Zheng (<sup>*</sup>Equal contribution)</p>
-                        <p class="pub-summary">Tracks patient state across visits and checks proposed oncology decisions against local policies. In retrospective evaluation on MIMIC-IV-CANCER, Gelato scored 39.10 on validity-weighted quality versus 19.32 for the best of seven zero-shot baselines.</p>
-                        <div class="pub-links"><a href="https://github.com/davidwushi1145/gelato" target="_blank" rel="noopener noreferrer" aria-label="View Gelato code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
-                    <a class="pub-image" href="./Files/gelato_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size Gelato figure">
+                    <div class="pub-links">
+                        <a href="https://github.com/davidwushi1145/gelato" target="_blank" rel="noopener noreferrer" aria-label="View Gelato code on GitHub">Code <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <a class="pub-image" href="./Files/gelato_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View figure for Gelato at full size">
                         <img src="./Files/gelato_fig-400.webp"
                              srcset="./Files/gelato_fig-400.webp 400w, ./Files/gelato_fig-800.webp 800w"
-                             sizes="(max-width: 600px) min(280px, calc(100vw - 40px)), (max-width: 900px) 220px, 280px"
+                             sizes="auto, (max-width: 1040px) 28vw, 280px"
                              width="400" height="213" loading="lazy" decoding="async" alt="Gelato Framework">
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
+                    <p class="pub-summary">Tracks patient state across visits and checks proposed oncology decisions against local policies. In retrospective evaluation on MIMIC-IV-CANCER, Gelato scored 39.10 on validity-weighted quality versus 19.32 for the best of seven zero-shot baselines.</p>
                 </article>
-                <article id="pertal" class="publication-item">
+                <article id="pertal" class="publication-item" tabindex="-1">
                     <div class="pub-content">
-                        <p class="pub-meta">Briefings in Bioinformatics · 2026</p>
-                        <span class="badge">Accepted · ECCB 2026 Poster</span>
+                        <div class="pub-heading">
+                            <p class="pub-meta">Briefings in Bioinformatics · 2026</p>
+                            <span class="badge">Accepted · ECCB 2026 Poster</span>
+                        </div>
                         <h3>PertAL: An Efficient and Robust Active Learning Framework for Budget-Constrained Single-Cell Perturbation Screens</h3>
                         <p class="authors">S Tao, <strong>Yuanxian Li</strong>, M Wu, J Zheng</p>
-                        <p class="pub-summary">Selects perturbations using LLM-guided biological reasoning, multi-view feature diversity, and gradient sensitivity. Across three Perturb-seq datasets, PertAL outperformed ten active learning baselines and matched full-set predictive performance with one-third of the training data.</p>
-                        <div class="pub-links"><a href="https://github.com/JieZheng-ShanghaiTech/PertAL" target="_blank" rel="noopener noreferrer" aria-label="View PertAL code on GitHub">Code <span aria-hidden="true">↗</span></a><a href="https://www.eccb.org/2026/posters/poster/a-s-b-19-pertal-an-efficient-and-robust-active-learning-framework-for-budget-constrained-single-cell-perturbation-screens.html" target="_blank" rel="noopener noreferrer" aria-label="View PertAL ECCB 2026 poster">Poster <span aria-hidden="true">↗</span></a></div>
                     </div>
-                    <a class="pub-image" href="./Files/pertal_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size PertAL figure">
+                    <div class="pub-links">
+                        <a href="https://github.com/JieZheng-ShanghaiTech/PertAL" target="_blank" rel="noopener noreferrer" aria-label="View PertAL code on GitHub">Code <span aria-hidden="true">↗</span></a>
+                        <a href="https://www.eccb.org/2026/posters/poster/a-s-b-19-pertal-an-efficient-and-robust-active-learning-framework-for-budget-constrained-single-cell-perturbation-screens.html" target="_blank" rel="noopener noreferrer" aria-label="View PertAL ECCB 2026 poster">Poster <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <a class="pub-image" href="./Files/pertal_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View figure for PertAL at full size">
                         <img src="./Files/pertal_fig-400.webp"
                              srcset="./Files/pertal_fig-400.webp 400w, ./Files/pertal_fig-800.webp 800w"
-                             sizes="(max-width: 600px) min(280px, calc(100vw - 40px)), (max-width: 900px) 220px, 280px"
+                             sizes="auto, (max-width: 1040px) 28vw, 280px"
                              width="400" height="276" loading="lazy" decoding="async" alt="PertAL Framework">
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
+                    <p class="pub-summary">Selects perturbations using LLM-guided biological reasoning, multi-view feature diversity, and gradient sensitivity. Across three Perturb-seq datasets, PertAL outperformed ten active learning baselines and matched full-set predictive performance with one-third of the training data.</p>
                 </article>
-                <article id="basis" class="publication-item">
+                <article id="basis" class="publication-item" tabindex="-1">
                     <div class="pub-content">
-                        <p class="pub-meta">ACM BCB · 2026</p>
-                        <span class="badge">Full paper · Long Oral</span>
-                        <h3><a href="https://doi.org/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer">BASIS: An
-                            LLM-Empowered Benchmark and Agent System for Inferring Synthetic Lethality</a></h3>
+                        <div class="pub-heading">
+                            <p class="pub-meta">ACM BCB · 2026</p>
+                            <span class="badge">Full paper · Long Oral</span>
+                        </div>
+                        <h3>BASIS: An LLM-Empowered Benchmark and Agent System for Inferring Synthetic Lethality</h3>
                         <p class="authors"><strong>Yuanxian Li</strong>, S Tao, Y Feng, J Zheng</p>
-                        <p class="pub-summary">Introduces SL-Bench (seven hierarchical reasoning tasks) and SL-Agent (a neuro-symbolic GraphRAG Solver-Verifier), enabling an 8B open-source model to outperform proprietary baselines on the hardest synthetic-lethality task.</p>
-                        <div class="pub-links"><a href="https://doi.org/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer" aria-label="Read BASIS paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/davidwushi1145/BASIS" target="_blank" rel="noopener noreferrer" aria-label="View BASIS code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
-                    <a class="pub-image" href="./Files/basis_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size BASIS figure">
+                    <div class="pub-links">
+                        <a href="https://doi.org/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer" aria-label="Read BASIS paper">Paper <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/davidwushi1145/BASIS" target="_blank" rel="noopener noreferrer" aria-label="View BASIS code on GitHub">Code <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <a class="pub-image" href="./Files/basis_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View figure for BASIS at full size">
                         <img src="./Files/basis_fig-400.webp"
                              srcset="./Files/basis_fig-400.webp 400w, ./Files/basis_fig-800.webp 800w"
-                             sizes="(max-width: 600px) min(280px, calc(100vw - 40px)), (max-width: 900px) 220px, 280px"
+                             sizes="auto, (max-width: 1040px) 28vw, 280px"
                              width="400" height="225" loading="lazy" decoding="async" alt="BASIS Framework">
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
+                    <p class="pub-summary">Introduces SL-Bench (seven hierarchical reasoning tasks) and SL-Agent (a neuro-symbolic GraphRAG Solver-Verifier), enabling an 8B open-source model to outperform proprietary baselines on the hardest synthetic-lethality task.</p>
                 </article>
-                <article id="gil-ddi" class="publication-item">
+                <article id="gil-ddi" class="publication-item" tabindex="-1">
                     <div class="pub-content">
-                        <p class="pub-meta">Knowledge and Information Systems · 2026</p>
-                        <h3><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7"
-                               target="_blank" rel="noopener noreferrer">GIL-DDI: Multi-View Graph Invariant Learning for Unknown Drug-Drug
-                            Interaction Prediction</a></h3>
+                        <div class="pub-heading">
+                            <p class="pub-meta">Knowledge and Information Systems · 2026</p>
+                        </div>
+                        <h3>GIL-DDI: Multi-View Graph Invariant Learning for Unknown Drug-Drug Interaction Prediction</h3>
                         <p class="authors"><strong>Yuanxian Li</strong><sup>*</sup>, Y Du<sup>*</sup>, H Peng, Z He, X Jin, C Xie (<sup>*</sup>Equal contribution)</p>
-                        <p class="pub-summary">Extracts transferable invariant features from multi-view drug knowledge graphs via graph attention networks to mitigate feature shift when predicting interactions for unseen drugs.</p>
-                        <div class="pub-links"><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7" target="_blank" rel="noopener noreferrer" aria-label="Read GIL-DDI paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/davidwushi1145/GIL-DDI" target="_blank" rel="noopener noreferrer" aria-label="View GIL-DDI code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
-                    <a class="pub-image" href="./Files/ddi_fig.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full-size GIL-DDI figure">
+                    <div class="pub-links">
+                        <a href="https://link.springer.com/article/10.1007/s10115-025-02636-7" target="_blank" rel="noopener noreferrer" aria-label="Read GIL-DDI paper">Paper <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/davidwushi1145/GIL-DDI" target="_blank" rel="noopener noreferrer" aria-label="View GIL-DDI code on GitHub">Code <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <a class="pub-image" href="./Files/ddi_fig.jpg" target="_blank" rel="noopener noreferrer" aria-label="View figure for GIL-DDI at full size">
                         <img src="./Files/ddi_fig-400.webp"
                              srcset="./Files/ddi_fig-400.webp 400w, ./Files/ddi_fig-800.webp 800w"
-                             sizes="(max-width: 600px) min(280px, calc(100vw - 40px)), (max-width: 900px) 220px, 280px"
+                             sizes="auto, (max-width: 1040px) 28vw, 280px"
                              width="400" height="230" loading="lazy" decoding="async" alt="GIL-DDI Architecture">
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
+                    <p class="pub-summary">Extracts transferable invariant features from multi-view drug knowledge graphs via graph attention networks to mitigate feature shift when predicting interactions for unseen drugs.</p>
                 </article>
-                <article id="retinexmamba" class="publication-item">
+                <article id="retinexmamba" class="publication-item" tabindex="-1">
                     <div class="pub-content">
-                        <p class="pub-meta">ICONIP · 2024</p>
-                        <h3><a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30"
-                               target="_blank" rel="noopener noreferrer">RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement</a>
-                        </h3>
+                        <div class="pub-heading">
+                            <p class="pub-meta">ICONIP · 2024</p>
+                        </div>
+                        <h3>RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement</h3>
                         <p class="authors">J Bai, Y Yin, Q He, <strong>Yuanxian Li</strong>, X Zhang</p>
-                        <p class="pub-summary">Combines Retinex physical decomposition with State Space Models (Mamba) and fused attention to achieve low-light image enhancement with lower computational overhead than Transformer-based baselines.</p>
-                        <div class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30" target="_blank" rel="noopener noreferrer" aria-label="Read RetinexMamba paper">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer" aria-label="View RetinexMamba code on GitHub">Code <span aria-hidden="true">↗</span></a></div>
                     </div>
-                    <a class="pub-image" href="./Files/low_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size RetinexMamba figure">
+                    <div class="pub-links">
+                        <a href="https://link.springer.com/chapter/10.1007/978-981-96-6596-9_30" target="_blank" rel="noopener noreferrer" aria-label="Read RetinexMamba paper">Paper <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer" aria-label="View RetinexMamba code on GitHub">Code <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <a class="pub-image" href="./Files/low_fig.png" target="_blank" rel="noopener noreferrer" aria-label="View figure for RetinexMamba at full size">
                         <img src="./Files/low_fig-400.webp"
                              srcset="./Files/low_fig-400.webp 400w, ./Files/low_fig-800.webp 800w"
-                             sizes="(max-width: 600px) min(280px, calc(100vw - 40px)), (max-width: 900px) 220px, 280px"
-                             width="400" height="269" loading="lazy" decoding="async"
-                             alt="RetinexMamba Architecture">
+                             sizes="auto, (max-width: 1040px) 28vw, 280px"
+                             width="400" height="269" loading="lazy" decoding="async" alt="RetinexMamba Architecture">
                         <span class="figure-caption">View figure <span aria-hidden="true">↗</span></span>
                     </a>
+                    <p class="pub-summary">Combines Retinex physical decomposition with State Space Models (Mamba) and fused attention to achieve low-light image enhancement with lower computational overhead than Transformer-based baselines.</p>
                 </article>
             </div>
         </div>
@@ -282,17 +238,84 @@
 
     <section id="research" class="section" aria-labelledby="research-title" tabindex="-1">
         <div class="container">
-            <h2 id="research-title" class="section-title">Research Interests</h2>
+            <h2 id="research-title" class="section-title">Research &amp; Biography</h2>
+            <div id="bio" class="biography" tabindex="-1">
+                <p>I’m a master’s student in Computer Science and Technology at <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener noreferrer">ShanghaiTech University</a> in Shanghai, China.
+                    I work with <a href="https://sist.shanghaitech.edu.cn/zhengjie/main.htm" target="_blank" rel="noopener noreferrer">Prof. Jie Zheng</a>
+                    in the <a href="https://sist.shanghaitech.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Information Science and Technology (SIST)</a>.
+                    I earned my B.S. in Software Engineering from Yunnan University in 2025.</p>
+                <p>My research in <strong>AI for Science</strong> focuses on how LLM agents use biomedical knowledge and how we can verify their reasoning.</p>
+            </div>
             <div class="research-grid">
                 <div class="research-item">
-                    <h3>LLM Agents, Verification &amp; Evaluation</h3>
-                    <p>Longitudinal state tracking, solver–verifier loops with GraphRAG grounding, and benchmarks that test multi-step scientific and clinical reasoning.</p>
+                    <h3>LLM agents, verification &amp; evaluation</h3>
+                    <p>I study how agents track a patient’s history, check decisions against clinical guidelines and reason about gene interactions.</p>
+                    <div class="research-links"><a href="#gelato">Gelato</a><a href="#basis">BASIS</a></div>
                 </div>
                 <div class="research-item">
-                    <h3>Knowledge Graphs &amp; AI for Science</h3>
-                    <p>Multi-view graph invariant learning and active learning for biomedical discovery across precision oncology, synthetic lethality, unseen drug interactions, and single-cell perturbation screens.</p>
+                    <h3>Knowledge graphs &amp; active learning</h3>
+                    <p>I use knowledge graphs to predict interactions involving unseen drugs and active learning to choose which single-cell experiments to run.</p>
+                    <div class="research-links"><a href="#gil-ddi">GIL-DDI</a><a href="#pertal">PertAL</a></div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="news" class="section" aria-labelledby="news-title" tabindex="-1">
+        <div class="container">
+            <h2 id="news-title" class="section-title">News</h2>
+            <!-- The profile preview reuses the date and headline of the newest entry. -->
+            <ul class="news-list">
+                <li>
+                    <time class="date" datetime="2026-12">Dec 2026</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#gelato">Gelato</a> accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI 2027</a></span> (Main Technical Track).
+                        <span class="news-links"><a href="https://github.com/davidwushi1145/gelato" target="_blank" rel="noopener noreferrer">Code</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2026-11">Nov 2026</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#pertal">PertAL</a> accepted by <a href="https://academic.oup.com/bib" target="_blank" rel="noopener noreferrer">Briefings in Bioinformatics</a></span>.
+                        <span class="news-links"><a href="https://github.com/JieZheng-ShanghaiTech/PertAL" target="_blank" rel="noopener noreferrer">Code</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2026-08">Aug 2026</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#pertal">PertAL</a> accepted as a poster at <a href="https://eccb2026.org/" target="_blank" rel="noopener noreferrer">ECCB 2026</a></span>.
+                        <span class="news-links"><a href="https://www.eccb.org/2026/posters/poster/a-s-b-19-pertal-an-efficient-and-robust-active-learning-framework-for-budget-constrained-single-cell-perturbation-screens.html" target="_blank" rel="noopener noreferrer">Poster</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2026-05">May 2026</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#basis">BASIS</a> accepted at <a href="https://acm-bcb.org/" target="_blank" rel="noopener noreferrer">ACM BCB 2026</a></span> (full paper, Long Oral).
+                        <span class="news-links"><a href="https://dl.acm.org/doi/10.1145/3807503.3819483" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://github.com/davidwushi1145/BASIS" target="_blank" rel="noopener noreferrer">Code</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2025-10">Oct 2025</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#gil-ddi">GIL-DDI</a> accepted by <a href="https://link.springer.com/journal/10115" target="_blank" rel="noopener noreferrer">Knowledge and Information Systems</a></span>.
+                        <span class="news-links"><a href="https://link.springer.com/article/10.1007/s10115-025-02636-7" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://github.com/davidwushi1145/GIL-DDI" target="_blank" rel="noopener noreferrer">Code</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2024-08">Aug 2024</time>
+                    <div class="content">
+                        <span class="news-headline"><a href="#retinexmamba">RetinexMamba</a> accepted at <a href="https://iconip2024.org/" target="_blank" rel="noopener noreferrer">ICONIP 2024</a></span>.
+                        <span class="news-links"><a href="https://arxiv.org/abs/2405.03349v2" target="_blank" rel="noopener noreferrer">Preprint</a> · <a href="https://github.com/YhuoyuH/RetinexMamba" target="_blank" rel="noopener noreferrer">Code</a></span>
+                    </div>
+                </li>
+                <li>
+                    <time class="date" datetime="2023-10">Oct 2023</time>
+                    <div class="content">
+                        <span class="news-headline">Multi-point recognition system based on YOLOv8</span>.
+                        <span class="news-links"><a href="https://banquan.tianyancha.com/rj/search/2023SR1773293" target="_blank" rel="noopener noreferrer">Registration</a> · <a href="./Files/zs1.pdf" target="_blank" rel="noopener noreferrer">Certificate</a></span>
+                    </div>
+                </li>
+            </ul>
         </div>
     </section>
 
@@ -301,7 +324,7 @@
             <h2 id="education-title" class="section-title">Education</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-date">2025.09 - Present</div>
+                    <div class="timeline-date">Sep 2025 – Present</div>
                     <div class="timeline-content">
                         <h3>ShanghaiTech University</h3>
                         <p>M.S. in Computer Science and Technology</p>
@@ -309,7 +332,7 @@
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-date">2021.09 - 2025.06</div>
+                    <div class="timeline-date">Sep 2021 – Jun 2025</div>
                     <div class="timeline-content">
                         <h3>Yunnan University</h3>
                         <p>B.S. in Software Engineering</p>
@@ -319,87 +342,24 @@
         </div>
     </section>
 
-    <section id="projects" class="section" aria-labelledby="projects-title" tabindex="-1">
-        <div class="container">
-            <h2 id="projects-title" class="section-title">Selected Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <p class="project-category">Spring Boot · Video platform</p>
-                    <h3>Ailiaili</h3>
-                    <p>A Spring Boot-based full-stack video platform imitating Bilibili, featuring video publishing,
-                        viewing, and bullet comments.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/Ailiaili" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <p class="project-category">Spring Cloud · Microservices</p>
-                    <h3>Microservice Delivery System</h3>
-                    <p>A delivery system based on Spring Cloud microservices architecture with complete governance
-                        features.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/elm_SpringCloud/" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </div>
-            </div>
-            <details class="more-content">
-                <summary>More projects <span class="detail-count">4</span></summary>
-                <div class="projects-grid">
-                <div class="project-card">
-                    <p class="project-category">ChatGLM-6B · Medical Q&amp;A</p>
-                    <h3>Medical ChatGLM</h3>
-                    <p>Fine-tuning ChatGLM-6B with a Chinese medical instruction dataset to improve medical Q&amp;A
-                        performance.</p>
-                </div>
-                <div class="project-card">
-                    <p class="project-category">PM4Py / Flask · Process mining</p>
-                    <h3>PM4Py Data Mining</h3>
-                    <p>A data mining backend using PM4Py and Flask for process mining tasks.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/v6" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <p class="project-category">Computer vision · Site safety</p>
-                    <h3>Safety Helmet Detection</h3>
-                    <p>A visualization interface for detecting safety helmets and hazardous areas on construction
-                        sites.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/Helmet" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <p class="project-category">OnlyOffice · Document collaboration</p>
-                    <h3>Online Work Platform</h3>
-                    <p>A document online work platform based on OnlyOffice, supporting document storage, online
-                        editing, and preview.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/davidwushi1145/software_experiment" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </div>
-                </div>
-            </details>
-        </div>
-    </section>
-
     <section id="awards" class="section" aria-labelledby="awards-title" tabindex="-1">
         <div class="container">
-            <h2 id="awards-title" class="section-title">Honors & Awards</h2>
-                <div class="award-group">
-                    <h3>2026</h3>
-                    <ul class="awards-list">
-                        <li><strong>National Scholarship for Graduate Students</strong>, Ministry of Education of China</li>
-                        <li><strong>Merit Student</strong>, ShanghaiTech University</li>
-                        <li><strong>Hua Hong Scholarship</strong>, ShanghaiTech University</li>
-                    </ul>
-                </div>
-                <div class="award-group">
-                    <h3>2025</h3>
-                    <ul class="awards-list">
-                        <li><strong>National Third Prize</strong>, First National College Student Meteorological Science and Technology Innovation Competition</li>
-                        <li><strong>Gold Prize</strong>, China International Student Innovation Competition (Yunnan Region)</li>
-                    </ul>
-                </div>
+            <h2 id="awards-title" class="section-title">Honors &amp; Awards</h2>
+            <div class="award-group">
+                <h3>2026</h3>
+                <ul class="awards-list">
+                    <li><strong>National Scholarship for Graduate Students</strong>, Ministry of Education of China</li>
+                    <li><strong>Merit Student</strong>, ShanghaiTech University</li>
+                    <li><strong>Hua Hong Scholarship</strong>, ShanghaiTech University</li>
+                </ul>
+            </div>
+            <div class="award-group">
+                <h3>2025</h3>
+                <ul class="awards-list">
+                    <li><strong>National Third Prize</strong>, First National College Student Meteorological Science and Technology Innovation Competition</li>
+                    <li><strong>Gold Prize</strong>, China International Student Innovation Competition (Yunnan Region)</li>
+                </ul>
+            </div>
             <details class="more-content">
                 <summary>More honors &amp; awards <span class="detail-count">9</span></summary>
                 <div class="award-group">
@@ -430,18 +390,78 @@
         </div>
     </section>
 
+    <section id="projects" class="section" aria-labelledby="projects-title" tabindex="-1">
+        <div class="container">
+            <h2 id="projects-title" class="section-title">Engineering Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <p class="project-category">Spring Boot · Video platform</p>
+                    <h3>Ailiaili</h3>
+                    <p>A Spring Boot-based full-stack video platform imitating Bilibili, featuring video publishing,
+                        viewing, and bullet comments.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/davidwushi1145/Ailiaili" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <p class="project-category">Spring Cloud · Microservices</p>
+                    <h3>Microservice Delivery System</h3>
+                    <p>A delivery system based on Spring Cloud microservices architecture with complete governance
+                        features.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/davidwushi1145/elm_SpringCloud/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <details class="more-content">
+                <summary>More projects <span class="detail-count">4</span></summary>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <p class="project-category">ChatGLM-6B · Medical Q&amp;A</p>
+                        <h3>Medical ChatGLM</h3>
+                        <p>Fine-tuning ChatGLM-6B with a Chinese medical instruction dataset to improve medical Q&amp;A
+                            performance.</p>
+                    </div>
+                    <div class="project-card">
+                        <p class="project-category">PM4Py / Flask · Process mining</p>
+                        <h3>PM4Py Data Mining</h3>
+                        <p>A data mining backend using PM4Py and Flask for process mining tasks.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/davidwushi1145/v6" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <p class="project-category">Computer vision · Site safety</p>
+                        <h3>Safety Helmet Detection</h3>
+                        <p>A visualization interface for detecting safety helmets and hazardous areas on construction
+                            sites.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/davidwushi1145/Helmet" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <p class="project-category">OnlyOffice · Document collaboration</p>
+                        <h3>Online Work Platform</h3>
+                        <p>A document online work platform based on OnlyOffice, supporting document storage, online
+                            editing, and preview.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/davidwushi1145/software_experiment" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </section>
+
 </main>
 
 <footer class="site-footer">
     <div class="container">
         <p>&copy; 2026 Yuanxian Li. <a href="mailto:yuanxianl@acm.org">Get in touch <span aria-hidden="true">↗</span></a></p>
+        <a id="back-to-top" href="#home" aria-label="Back to top"><span>Back to top</span> <span aria-hidden="true">↑</span></a>
     </div>
 </footer>
 
-<button id="back-to-top" type="button" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></button>
-
-<script src="./Files/main.js?v=20261207" defer></script>
+<script src="./Files/main.js?v=20261212" defer></script>
 </body>
-
-
 </html>

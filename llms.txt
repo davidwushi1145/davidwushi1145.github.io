@@ -4,13 +4,13 @@
 
 ## Academic Profile
 
-- [Homepage & Biography](https://wushiqwq.tech/#bio): Overview of academic background, affiliation at ShanghaiTech University (SIST), B.S. in Software Engineering from Yunnan University (2025), and research narrative.
-- [News](https://wushiqwq.tech/#news): Recent paper acceptances and milestones (AAAI 2027, Briefings in Bioinformatics, ECCB 2026, ACM BCB 2026).
-- [Selected Publications](https://wushiqwq.tech/#publications): Publication list with authors, venues, summaries, DOI/publisher links, and code repositories.
-- [Research Interests](https://wushiqwq.tech/#research): LLM agents, verification, and evaluation; knowledge graphs and AI for Science in biomedicine.
-- [Education](https://wushiqwq.tech/#education): ShanghaiTech University (M.S., 2025–Present) and Yunnan University (B.S., 2021–2025).
-- [Selected Projects](https://wushiqwq.tech/#projects): Open-source and engineering projects in LLM fine-tuning, process mining, computer vision, and web systems.
-- [Honors & Awards](https://wushiqwq.tech/#awards): National Scholarship for Graduate Students (2026), Merit Student at ShanghaiTech University (2026), Hua Hong Scholarship (2026), and competition awards.
+- [Selected Publications](https://wushiqwq.tech/#publications) — Authors, venues, summaries, publisher links, figures and code repositories.
+- [Research & Biography](https://wushiqwq.tech/#research) — LLM agents, verification, knowledge graphs and active learning in biomedicine.
+- [Biography](https://wushiqwq.tech/#bio) — ShanghaiTech University (SIST) affiliation, advisor and B.S. in Software Engineering from Yunnan University (2025).
+- [News](https://wushiqwq.tech/#news) — Paper acceptances and milestones (AAAI 2027, Briefings in Bioinformatics, ECCB 2026, ACM BCB 2026).
+- [Education](https://wushiqwq.tech/#education) — ShanghaiTech University (M.S., 2025–Present) and Yunnan University (B.S., 2021–2025).
+- [Honors & Awards](https://wushiqwq.tech/#awards) — National Scholarship for Graduate Students (2026), Merit Student at ShanghaiTech University (2026), Hua Hong Scholarship (2026), and competition awards.
+- [Engineering Projects](https://wushiqwq.tech/#projects) — Web systems, LLM fine-tuning, process mining and computer vision.
 
 ## Selected Publications
 
